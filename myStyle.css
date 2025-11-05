@@ -28,7 +28,7 @@ nav a {
     margin: 0 15px;
 }
 nav a:hover {
-    color: #FFD6BA;
+    color: #fda265;
     text-decoration: underline;
 }
 main {
@@ -38,7 +38,7 @@ main {
 #home, #about, #projects, #contact {
     margin: 20px 0;
     padding: 20px;
-    background-color: #fff;
+    background-color: #FFF2EB;
     border: 1px solid rgb(209, 209, 209);
     border-radius: 5px;
 }
@@ -56,4 +56,7 @@ footer {
     padding: 10px;
     font-size: 0.9em;
     color: #666;
+}
+#contact p a:hover {
+    color:  #ff9292;
 }
