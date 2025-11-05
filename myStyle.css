@@ -10,7 +10,7 @@ body {
     line-height: 1.6;
 }
 h1, h2 {
-    font-family: Georgia, serif; 
+    font-family: Georgia, serif; /* font family based on instruction */
 }
 header {
     background-color: #FFDCDC;
@@ -19,19 +19,19 @@ header {
     padding: 20px;
 }
 nav {
-    text-align: center;
+    text-align: center; /* centering the bars */
     padding: 10px 0;
 }
 nav a {
     color: rgb(107, 48, 48);
-    text-decoration: none;
+    text-decoration: none; /* removing the circles */
     margin: 0 15px;
 }
-nav a:hover {
+nav a:hover { /* animation when clicking */
     color: #fda265;
     text-decoration: underline; 
 }
-main {
+main { /* overall centering */
     width: 90%;
     margin: auto;
 }
